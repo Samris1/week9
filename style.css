@@ -1,0 +1,48 @@
+/* Basic page styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f8fc;
+  text-align: center;
+  padding: 40px;
+  color: #333;
+}
+
+/* Table styling */
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Headers */
+th {
+  background-color: #0077cc;
+  color: white;
+  padding: 12px;
+  text-transform: uppercase;
+  border: 2px solid #005fa3;
+}
+
+/* Cells */
+td {
+  padding: 12px;
+  border: 2px solid #0077cc;
+  font-size: 16px;
+}
+
+/* Hover effect */
+tr:hover {
+  background-color: #e6f3ff;
+}
+
+/* Link style */
+a {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: underline;
+}
